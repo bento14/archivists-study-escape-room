@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Archivist's Study — Escape Room</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div id="title-block">
+      <h1>THE ARCHIVIST'S STUDY</h1>
+      <p>One room. Three locks. Out before the tide bell.</p>
+    </div>
+    <div id="hud-stats">
+      <div class="stat"><span>TIME</span><strong id="stat-time">00:00</strong></div>
+      <div class="stat"><span>MOVES</span><strong id="stat-moves">0</strong></div>
+      <div class="stat"><span>HINTS</span><strong id="stat-hints">0</strong></div>
+      <button id="btn-hint" type="button">Hint</button>
+      <button id="btn-sound" type="button" aria-label="Toggle sound">Sound on</button>
+      <button id="btn-help" type="button">How to play</button>
+      <button id="btn-reset" type="button">Restart</button>
+    </div>
+  </header>
+
+  <main id="stage-row">
+    <section id="scene-wrap" aria-label="The locked study, one room in a single frame">
+      <div id="scene"></div>
+      <div id="hotspots"></div>
+      <div id="panel" hidden></div>
+      <div id="toast" hidden></div>
+    </section>
+
+    <aside id="side">
+      <section id="objective-box">
+        <h2>OBJECTIVE</h2>
+        <p id="objective">Search the study. The door has three locks — none of them opens by force.</p>
+      </section>
+      <section id="locks-box">
+        <h2>THE DOOR — 3 LOCKS</h2>
+        <ol id="lock-list"></ol>
+      </section>
+      <section id="log-box">
+        <h2>WHAT YOU NOTICE</h2>
+        <ul id="log"></ul>
+      </section>
+    </aside>
+  </main>
+
+  <footer id="inventory-bar">
+    <div id="inventory-label">INVENTORY<br><span>click an item, then use it</span></div>
+    <div id="inventory"></div>
+    <div id="selected-note">Nothing selected. Click anything in the room to examine it.</div>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
